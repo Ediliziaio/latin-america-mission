@@ -10,9 +10,9 @@ PT = {
 
     # ---- SEO ----
     "title": "Latin America Mission 2026 | Missão empresarial no Ceará",
-    "meta_desc": "Missão empresarial italiana no Ceará, de 16 a 20 de novembro de 2026: rodadas de negócios, visitas ao Porto do Pecém e ao Rinascimento Design District.",
+    "meta_desc": "Arquivo da missão · Missão empresarial italiana no Ceará, de 16 a 20 de novembro de 2026: rodadas de negócios, visitas ao Porto do Pecém e ao Rinascimento Design District.",
     "og_title": "Latin America Mission 2026 — Ceará, Brasil | 16 a 20 de novembro",
-    "og_desc": "Uma semana de rodadas de negócios, visitas industriais e relações institucionais entre empresas italianas e o sistema produtivo do Ceará. Inscrições abertas.",
+    "og_desc": "Uma semana de rodadas de negócios, visitas industriais e relações institucionais entre empresas italianas e o sistema produtivo do Ceará.",
     "locale": "pt_BR",
 
     # ---- nav ----
@@ -24,9 +24,9 @@ PT = {
         ("#programma", "Programação"),
         ("#faq", "Perguntas"),
     ],
-    "nav_extra": [("#adesioni", "Inscrições"), ("#contatti", "Contato")],
+    "nav_extra": [("#adesioni", "Solicite informações"), ("#contatti", "Contato")],
     "nav_aria": "Navegação principal",
-    "nav_cta": "Inscreva-se",
+    "nav_cta": "Solicite informações",
     "menu_label": "Abrir o menu",
     "skip": "Ir para o conteúdo principal",
 
@@ -37,12 +37,12 @@ PT = {
     "hero_place": "Ceará, Brasil",
     "hero_dates": "16 – 20 de novembro de 2026",
     "hero_sub": "Cinco dias para abrir um caminho concreto de internacionalização entre a Europa e a América Latina: rodadas de negócios selecionadas, visitas ao Porto do Pecém e à ZPE, mesas institucionais com o Governo do Estado do Ceará e a FIEC.",
-    "hero_cta_1": "Envie sua inscrição",
+    "hero_cta_1": "Solicite informações",
     "hero_cta_2": "Conheça a missão",
     "hero_meta": [
         ("Formato", "Rodadas · Visitas · Networking"),
         ("Promotor", "Studio Armando Rossi & Partners"),
-        ("Inscrições", "Abertas até o limite de vagas"),
+        ("Inscrições", "Encerradas"),
     ],
     "scroll": "Role",
 
@@ -56,7 +56,7 @@ PT = {
     "mission_eyebrow": "A missão",
     "mission_h2": "Uma ponte industrial entre a Europa e a América Latina",
     "mission_p": [
-        "Estão abertas as inscrições para a <strong>Latin America Mission</strong>, promovida pelo Studio Armando Rossi &amp; Partners, com o apoio institucional do Governo do Estado do Ceará, da FIEC, da Câmara de Comércio Ítalo-Brasileira do Rio de Janeiro (Delegação do Ceará) e do Sistema Italia.",
+        "A <strong>Latin America Mission</strong> foi promovida pelo Studio Armando Rossi &amp; Partners, com o apoio institucional do Governo do Estado do Ceará, da FIEC, da Câmara de Comércio Ítalo-Brasileira do Rio de Janeiro (Delegação do Ceará) e do Sistema Italia.",
         "Uma missão empresarial dedicada às oportunidades de <strong>internacionalização, exportação e parcerias industriais</strong> entre a Europa e a América Latina, com rodadas de negócios B2B, visitas institucionais e técnicas e atividades de networking nos setores de energia, logística e infraestrutura, máquinas e equipamentos, agroalimentar e tecnologias digitais.",
         "Foco especial nas cadeias de <strong>design, mobiliário, rochas ornamentais, superfícies, materiais, interiores e arquitetura</strong>, com a apresentação do Rinascimento Design District, o novo ecossistema internacional do design que integra indústria, matérias-primas, inovação e logística.",
         "Para as empresas participantes está ainda previsto apoio na identificação de editais e instrumentos para a internacionalização, com acesso a financiamentos facilitados e contribuições a fundo perdido.",
@@ -71,7 +71,7 @@ PT = {
     "fact_support_k": "Apoio institucional",
     "fact_support_v": "Governo do Estado do Ceará · FIEC – Federação das Indústrias do Estado do Ceará · Câmara Ítalo-Brasileira de Comércio e Indústria do Rio de Janeiro — Delegação do Ceará · Sistema Italia",
     "fact_open_k": "Inscrições",
-    "fact_open_v": "Abertas",
+    "fact_open_v": "Encerradas",
 
     # ---- por que o ceará ----
     "why_eyebrow": "Por que o Ceará",
@@ -162,7 +162,7 @@ PT = {
         "Entre as oportunidades apresentadas durante a missão, o Rinascimento Design District é um <strong>ecossistema industrial integrado</strong> de design, materiais, interiores e manufatura avançada.",
         "Um único distrito produtivo que conecta empresas, fornecedores, showrooms, logística, serviços, inovação e internacionalização: a referência natural para quem entra no Brasil com um projeto industrial, e não apenas comercial.",
     ],
-    "rin_cta": "Participe da apresentação",
+    "rin_cta": "Solicite informações",
     "rin_visual_small": "Design · Materiais · Manufatura",
     "why_now_eyebrow": "Por que agora",
     "why_now_h3": "Uma plataforma complementar, não uma mudança de endereço",
@@ -227,7 +227,7 @@ PT = {
 
     # ---- perguntas frequentes ----
     "faq_eyebrow": "Perguntas frequentes",
-    "faq_h2": "Tudo o que é preciso saber antes de se inscrever",
+    "faq_h2": "Perguntas sobre a missão no Brasil",
     "faq": [
         ("Quem pode participar da Latin America Mission?",
          "A missão é aberta a empresas, escritórios profissionais e operadores econômicos italianos e europeus interessados em exportação, parcerias industriais ou instalação produtiva no Brasil. Não há porte mínimo: o que conta é a aderência setorial e um objetivo concreto."),
@@ -243,21 +243,21 @@ PT = {
          "A missão ocorre com o apoio institucional do Governo do Estado do Ceará, da FIEC, da Câmara Ítalo-Brasileira de Comércio e Indústria do Rio de Janeiro — Delegação do Ceará e do Sistema Italia, em preparação ao Acordo de Cooperação com o Governo do Ceará."),
         ("O que é o Rinascimento Design District?",
          "É um ecossistema industrial integrado dedicado a design, materiais, interiores e manufatura avançada: um distrito produtivo que conecta empresas, fornecedores, showrooms, logística, serviços e inovação. É apresentado durante a missão e está aberto a projetos de cooperação, internacionalização e instalação."),
-        ("Como me inscrevo e até quando?",
-         "Basta preencher o formulário de inscrição nesta página. A equipe do Studio Armando Rossi &amp; Partners entra em contato com a programação detalhada, os custos e os próximos passos. As inscrições seguem abertas até o limite de vagas."),
+        ("Ainda posso me inscrever na missão de novembro?",
+         "As inscrições de novembro estão encerradas. Entre em contato para saber mais sobre a programação e iniciativas futuras."),
     ],
 
     # ---- formulário ----
-    "form_eyebrow": "Inscrições abertas",
-    "form_h2": "Participe da Latin America Mission",
-    "form_p": "Preencha o formulário para manifestar seu interesse. A equipe do Studio Armando Rossi &amp; Partners entra em contato com a programação detalhada, os custos de participação e os próximos passos. Sem compromisso nesta fase.",
+    "form_eyebrow": "Arquivo da missão",
+    "form_h2": "Informações sobre a missão no Ceará",
+    "form_p": "As inscrições de novembro estão encerradas. Entre em contato para saber mais sobre a programação e iniciativas futuras.",
     "form_perks": [
         "Agenda personalizada de rodadas de negócios com empresas e parceiros locais",
         "Acesso às visitas institucionais e técnicas (Porto do Pecém, ZPE Ceará)",
         "Apresentação do Rinascimento Design District",
         "Networking com instituições e stakeholders brasileiros",
     ],
-    "form_h3": "Formulário de inscrição",
+    "form_h3": "Pedido de informações",
     "form_sub": 'Os campos marcados com <span class="req">*</span> são obrigatórios.',
     "f_company": "Razão social",
     "f_contact": "Responsável",
@@ -291,13 +291,13 @@ PT = {
     "f_message": "Observações ou mensagem",
     "f_message_ph": "Conte em duas linhas o que você procura no Brasil: usamos isso para montar sua agenda.",
     "f_privacy": 'Autorizo o tratamento dos meus dados pessoais nos termos do Reg. UE 2016/679 (GDPR) e da Lei 13.709/2018 (LGPD) para as finalidades ligadas à participação na missão. <span class="req">*</span>',
-    "f_submit": "Enviar inscrição",
+    "f_submit": "Solicite informações",
     "f_sending": "Enviando…",
     "f_error": "Não foi possível enviar. Escreva para {email}.",
     "f_note": "Ou escreva para",
-    "f_success_h3": "Inscrição recebida. Obrigado.",
-    "f_success_p": "A equipe do Studio Armando Rossi &amp; Partners entra em contato em breve com a programação detalhada e os próximos passos.",
-    "f_mail_subject": "Inscrição — Latin America Mission 2026",
+    "f_success_h3": "Pedido recebido. Obrigado.",
+    "f_success_p": "A equipe entrará em contato sobre o seu pedido.",
+    "f_mail_subject": "Solicite informações — Latin America Mission",
 
     # ---- galeria ----
     "gal_eyebrow": "O Ceará em imagens",
@@ -318,9 +318,9 @@ PT = {
     "countdown_label": "Para o embarque",
     "countdown_unit": "dias",
     "countdown_today": "A missão está acontecendo",
-    "ics_label": "Adicionar ao calendário",
-    "sticky_cta": "Inscreva-se na missão",
-    "sticky_dates": "16 a 20 de nov. de 2026 · vagas limitadas",
+    "ics_label": "Datas da missão (.ics)",
+    "sticky_cta": "Solicite informações",
+    "sticky_dates": "Arquivo da missão · 16–20/11/2026",
     "top_label": "Voltar ao topo",
     "close_label": "Fechar",
     "zoom_label": "Ampliar a imagem",

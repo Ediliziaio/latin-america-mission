@@ -1006,13 +1006,13 @@ Sitemap: {base}/sitemap.xml
 - Settori della missione: {sectors}
 - Progetto di punta presentato: Rinascimento Design District, con le filiere di {segments}
 - Finanza agevolata: accompagnamento nell'accesso agli strumenti SIMEST (Fondo 394/81) per finanziare la partecipazione a missioni, fiere ed eventi internazionali, con possibile quota a fondo perduto (valutazione caso per caso di SIMEST)
-- Adesioni: aperte fino a esaurimento posti
+- Adesioni di novembre chiuse. La segreteria resta disponibile per informazioni.
 - Contatti: {email} · {phone}
 
 ## Pagine
-- [Sito ufficiale (IT)]({base}/): programma, settori, partner, FAQ e modulo di adesione
-- [Official website (EN)]({base}/en/): programme, sectors, partners, FAQ and application form
-- [Site oficial (PT-BR)]({base}/pt/): programação, setores, parceiros, perguntas frequentes e formulário de inscrição
+- [Sito ufficiale (IT)]({base}/): programma, settori, partner, FAQ e modulo di contatto
+- [Official website (EN)]({base}/en/): programme, sectors, partners, FAQ and contact form
+- [Site oficial (PT-BR)]({base}/pt/): programação, setores, parceiros, perguntas frequentes e formulário de contato
 
 ## Documenti
 - [Economic Report del Governo dello Stato del Ceará (PDF, inglese, 1º luglio 2026)]({base}/assets/{doc}):
